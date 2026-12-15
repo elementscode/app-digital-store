@@ -10,8 +10,8 @@ import { StoreLayout } from "#app/shared/templates/store-layout";
 import { signin } from "#app/shared/services/auth";
 
 // The seeded creator account (app/migrations/*-demo-store.migration.sql).
-const DEMO_EMAIL = "creator@bytestall.dev";
-const DEMO_PASSWORD = "bytestall";
+const DEMO_EMAIL = "creator@example.com";
+const DEMO_PASSWORD = "demo";
 
 interface SigninForm {
   email: string;

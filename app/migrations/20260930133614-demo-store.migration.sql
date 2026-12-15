@@ -1,7 +1,7 @@
--- demo store: the creator (creator@bytestall.dev / bytestall), six products and a dozen past sales
+-- demo store: the creator (creator@example.com / demo), six products and a dozen past sales
 
 insert into users (email, name, passwordHash, role)
-     values ('creator@bytestall.dev', 'Juno Park', crypt('bytestall', genSalt('bf', 12)), 'admin');
+     values ('creator@example.com', 'Juno Park', crypt('demo', genSalt('bf', 12)), 'admin');
 
 insert into products (slug, title, description, priceCents, coverType, coverData, fileName, fileType, fileSize, fileData, createdAt)
      values ('folio-portfolio-template',
