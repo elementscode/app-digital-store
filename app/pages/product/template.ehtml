@@ -82,7 +82,7 @@ async function onBuy(productId: string, form: BuyForm) {
   private form: BuyForm = { email: "", error: "", busy: false },
 )>
   <head>
-    <title>{product.title} · bytestall</title>
+    <title>{product.title} · Digital Store</title>
     <meta name="description" content={product.description}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

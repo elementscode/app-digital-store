@@ -48,7 +48,7 @@ function onCreate(state: ProductsState) {
   private state: ProductsState = { rows: initial, form: blankForm(), errors: {}, formError: "", busy: false, added: "" },
 )>
   <head>
-    <title>Products · bytestall</title>
+    <title>Products · Digital Store</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

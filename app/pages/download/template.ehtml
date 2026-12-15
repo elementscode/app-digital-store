@@ -7,7 +7,7 @@ import type { DownloadLink } from "#app/shared/services/links";
 
 <html lang="en" class="page-download" (link: DownloadLink, libraryUrl: string)>
   <head>
-    <title>Download {link.productTitle} · bytestall</title>
+    <title>Download {link.productTitle} · Digital Store</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

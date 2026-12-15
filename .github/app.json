@@ -1,0 +1,86 @@
+{
+  "app": "bytestall",
+  "slug": "digital-store",
+  "name": "Digital Store",
+  "kind": "digital store",
+  "lede": "An open source digital store for a creator who sells templates and ebooks, with product pages, card checkout through Stripe, emailed download links and a sales dashboard. You customize the digital store with your AI agent as your business needs change.",
+  "features": [
+    {
+      "title": "Storefront",
+      "text": "Shoppers see every product with its cover, category and price. A product page shows the description and the file type."
+    },
+    {
+      "title": "Guest checkout",
+      "text": "A shopper buys with an email address and a card on Stripe. No account is needed."
+    },
+    {
+      "title": "Download links",
+      "text": "After payment the buyer receives an email with a download link. The link works five times over 30 days."
+    },
+    {
+      "title": "Buyer library",
+      "text": "A buyer opens the library link from the email to see everything bought with that email address."
+    },
+    {
+      "title": "Sales dashboard",
+      "text": "The creator sees total revenue, sales, average sale, downloads and buyers, then each product's sales and each recent sale. The dashboard updates on every open page when a sale arrives."
+    },
+    {
+      "title": "Product uploads",
+      "text": "The creator uploads a product with a title, a description, a price, a cover image and the file to sell. The creator can also resend a buyer's download email with a fresh link."
+    }
+  ],
+  "shots": [
+    {
+      "key": "store",
+      "label": "Store",
+      "text": "The storefront with a cover, category, title and price for each product."
+    },
+    {
+      "key": "product",
+      "label": "Product",
+      "text": "One product with its description, file type and the email field and button for buying it."
+    },
+    {
+      "key": "sales",
+      "label": "Sales",
+      "text": "The creator's dashboard with revenue, sales, downloads, buyers and the sales of each product."
+    },
+    {
+      "key": "products",
+      "label": "Products",
+      "text": "The creator's product list with each price and sales count, and the form for uploading a new product."
+    }
+  ],
+  "requests": [
+    "Add discount codes that take a percentage off a product at checkout.",
+    "Let me bundle three products into one pack at a lower price.",
+    "Email me a summary of the week's sales every Monday morning."
+  ],
+  "parts": [
+    {
+      "title": "Sign-in and sessions",
+      "text": "The creator signs in to reach the sales dashboard and the product uploads. Shoppers and buyers need no account."
+    },
+    {
+      "title": "Channels",
+      "text": "A channel tells every open dashboard to refresh when a sale arrives or the creator resends an email."
+    },
+    {
+      "title": "Email",
+      "text": "The download email carries the download link and the library link."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly, such as the function that loads the sales dashboard and the function that resends a download email."
+    },
+    {
+      "title": "File uploads",
+      "text": "The creator uploads a cover image and the product file together in one form."
+    },
+    {
+      "title": "Migrations",
+      "text": "SQL files define the tables and the sample products and sales, and the build applies each file."
+    }
+  ]
+}

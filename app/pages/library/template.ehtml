@@ -16,7 +16,7 @@ function entries(links: DownloadLink[]): LibraryEntry[] {
 
 <html lang="en" class="page-library" (email: string, links: DownloadLink[])>
   <head>
-    <title>Your library · bytestall</title>
+    <title>Your library · Digital Store</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

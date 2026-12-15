@@ -18,7 +18,7 @@ function formatExpiry(d: Date): string {
 )>
   <body class="email download">
     <div class="email-wrap">
-      <p class="brand">BYTESTALL</p>
+      <p class="brand">DIGITAL STORE</p>
 
       <h1>Your download is ready</h1>
 
@@ -36,7 +36,7 @@ function formatExpiry(d: Date): string {
       </p>
 
       <div class="email-footer">
-        <p>Sold by Juno Park Studio on bytestall. Reply to this email if something is wrong with your file.</p>
+        <p>Sold by Juno Park Studio on the digital store. Reply to this email if something is wrong with your file.</p>
       </div>
     </div>
   </body>

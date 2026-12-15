@@ -1,0 +1,58 @@
+{
+  "base": "http://localhost:4113",
+  "out": "/Users/cmather/elements/projects/demos/_shots/digital-store",
+  "debugPort": 9413,
+  "steps": [
+    {
+      "goto": "/signin"
+    },
+    {
+      "type": "input[name=email]",
+      "text": "creator@bytestall.dev"
+    },
+    {
+      "type": "input[name=password]",
+      "text": "bytestall"
+    },
+    {
+      "click": "button[type=submit]"
+    },
+    {
+      "wait": 1500
+    },
+    {
+      "goto": "/",
+      "settle": 2000
+    },
+    {
+      "eval": "const h=document.querySelector('.shop-hero'); h.style.padding='0'; h.style.margin='0'; h.querySelector('.lede').style.display='none'; document.querySelector('.shop-hero h1').style.fontSize='40px'; 1"
+    },
+    {
+      "wait": 500
+    },
+    {
+      "shot": "store"
+    },
+    {
+      "goto": "/products/folio-portfolio-template",
+      "settle": 2000
+    },
+    {
+      "shot": "product"
+    },
+    {
+      "goto": "/admin",
+      "settle": 2500
+    },
+    {
+      "shot": "sales"
+    },
+    {
+      "goto": "/admin/products",
+      "settle": 2500
+    },
+    {
+      "shot": "products"
+    }
+  ]
+}

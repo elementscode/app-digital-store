@@ -54,7 +54,7 @@ function onResend(state: DashState, sale: Sale) {
   private state: DashState = { value: initial, sentId: "", busyId: "", error: "" },
 ) oninit={() => listener.on("notify", () => onRefresh(state))}>
   <head>
-    <title>Sales · bytestall</title>
+    <title>Sales · Digital Store</title>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

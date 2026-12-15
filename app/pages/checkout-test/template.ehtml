@@ -31,7 +31,7 @@ function onPay(orderId: string, state: PayState) {
   private state: PayState = { busy: false, error: "" },
 )>
   <head>
-    <title>Checkout · bytestall</title>
+    <title>Checkout · Digital Store</title>
     <meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>

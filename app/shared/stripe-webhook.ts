@@ -7,7 +7,7 @@ const EVENTS = [
   "checkout.session.async_payment_succeeded",
 ] as const;
 
-const DESCRIPTION = "Registered by bytestall";
+const DESCRIPTION = "Registered by Digital Store";
 
 let ensured = "";
 

@@ -5,7 +5,7 @@ import { Product, coverUrl, formatPrice, productKind } from "#app/shared/service
 
 <html lang="en" class="page-home" (products: Product[], isAdmin: boolean)>
   <head>
-    <title>bytestall: templates and ebooks by Juno Park Studio</title>
+    <title>Digital Store: templates and ebooks by Juno Park Studio</title>
     <meta name="description" content="Design templates and ebooks for independent designers. Pay once, download instantly.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
